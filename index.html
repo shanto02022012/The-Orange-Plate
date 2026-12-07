@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Orange Plate — fresh food, warm moments, and memorable dining.">
+  <title>The Orange Plate — Good Food, Good Mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">FRESHLY MADE, ALWAYS WITH LOVE <span>✦</span> OPEN DAILY 11 AM — 10 PM</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="The Orange Plate home">
+      <span class="brand-mark">OP</span>
+      <span class="brand-name">the orange plate<small>GOOD FOOD. GOOD MOOD.</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#story">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#special">Specials</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Visit Us</a>
+    </nav>
+    <a class="header-cta" href="#menu">Explore Menu <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A LITTLE PLACE WITH BIG FLAVOUR</p>
+        <h1>Good food.<br><em>Great</em> company.</h1>
+        <p class="hero-description">From slow mornings to lively evenings, find your new favourite table at The Orange Plate.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Explore our menu <span>↗</span></a>
+          <a class="text-link" href="#story">Get to know us <span>→</span></a>
+        </div>
+        <div class="hero-note">
+          <div class="mini-avatars"><span>☺</span><span>✿</span><span>★</span></div>
+          <p><strong>Made for sharing</strong><br><small>Good moments start around the table.</small></p>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"></div>
+        <div class="photo-sticker"><span>FRESH</span><b>&</b><span>LOCAL</span></div>
+        <div class="hero-caption"><span>01 / 03</span><span>THE ART OF EATING WELL</span></div>
+      </div>
+      <div class="hero-side-label">GOOD TASTE LIVES HERE — EST. 2024</div>
+    </section>
+
+    <section class="ticker" aria-label="Our values">
+      <div>FRESH INGREDIENTS <span>✳</span> MADE WITH CARE <span>✳</span> GOOD COMPANY <span>✳</span> BIG FLAVOUR <span>✳</span> FRESH INGREDIENTS <span>✳</span> MADE WITH CARE <span>✳</span></div>
+    </section>
+
+    <section class="story section-wrap" id="story">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Warmly lit restaurant dining table">
+        <div class="image-note">A PLACE TO<br><strong>FEEL AT HOME.</strong></div>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">A SEAT AT OUR TABLE</p>
+        <h2>More than a meal.<br><em>It's a feeling.</em></h2>
+        <p>We believe the best meals are never just about what's on the plate. They're about the conversations, the little celebrations, and the people around you.</p>
+        <p>At The Orange Plate, we bring fresh ingredients, thoughtful cooking, and a relaxed atmosphere together — so every visit feels worth remembering.</p>
+        <a class="underlined-link" href="#contact">A little more about us <span>↗</span></a>
+        <div class="story-stats">
+          <div><strong>100%</strong><small>GOOD VIBES</small></div>
+          <div><strong>01</strong><small>HAPPY PLACE</small></div>
+          <div><strong>∞</strong><small>REASONS TO RETURN</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">MADE TO MAKE YOU HAPPY</p><h2>A menu worth<br><em>slowing down for.</em></h2></div>
+          <p>Comforting favourites, fresh flavours, and a few delicious surprises. Take a look around.</p>
+        </div>
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" data-filter="all" role="tab" aria-selected="true">All favourites</button>
+          <button class="menu-tab" data-filter="mains" role="tab" aria-selected="false">Mains</button>
+          <button class="menu-tab" data-filter="small" role="tab" aria-selected="false">Small plates</button>
+          <button class="menu-tab" data-filter="drinks" role="tab" aria-selected="false">Drinks</button>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card" data-category="mains">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Classic cheeseburger"><span class="menu-tag">HOUSE FAVOURITE</span></div>
+            <div class="menu-card-info"><div><h3>The Big Orange Burger</h3><p>Juicy grilled patty, cheddar, crisp lettuce, house sauce.</p></div><strong>৳ 420</strong></div>
+          </article>
+          <article class="menu-card" data-category="mains">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Pasta with fresh herbs"><span class="menu-tag">COMFORT FOOD</span></div>
+            <div class="menu-card-info"><div><h3>Creamy Garden Pasta</h3><p>Silky cream sauce, herbs, parmesan, seasonal vegetables.</p></div><strong>৳ 380</strong></div>
+          </article>
+          <article class="menu-card" data-category="small">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85" alt="Freshly baked pizza"><span class="menu-tag">MADE TO SHARE</span></div>
+            <div class="menu-card-info"><div><h3>Market Day Pizza</h3><p>Stone-baked base, tomato, mozzarella, fresh basil.</p></div><strong>৳ 520</strong></div>
+          </article>
+          <article class="menu-card" data-category="small">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Fresh salad bowl"></div>
+            <div class="menu-card-info"><div><h3>Crunchy Green Bowl</h3><p>Garden greens, cucumber, avocado, citrus dressing.</p></div><strong>৳ 290</strong></div>
+          </article>
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1513558161293-celodf47c6b?auto=format&fit=crop&w=800&q=85" alt="Fresh citrus drink" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544145945-f90425340c7e?w=800';">></div>
+            <div class="menu-card-info"><div><h3>Sunshine Cooler</h3><p>Fresh orange, lemon, mint, and a little sparkle.</p></div><strong>৳ 180</strong></div>
+          </article>
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Iced coffee in a glass"></div>
+            <div class="menu-card-info"><div><h3>Classic Iced Coffee</h3><p>Bold coffee, chilled milk, and a smooth finish.</p></div><strong>৳ 200</strong></div>
+          </article>
+        </div>
+        <p class="menu-disclaimer">Demo menu and sample prices — replace these with the restaurant's actual items and prices.</p>
+      </div>
+    </section>
+
+    <section class="special section-wrap" id="special">
+      <div class="special-copy">
+        <p class="eyebrow">A LITTLE SOMETHING EXTRA</p>
+        <h2>Your table.<br>Our <em>treat.</em></h2>
+        <p>Make an ordinary day feel a little more special. Bring your favourite people and enjoy our featured sharing combo.</p>
+        <div class="offer-line"><span>THE HAPPY TABLE COMBO</span><strong>৳ 799</strong></div>
+        <small class="offer-note">Sample offer for this demo website. Terms and availability would be set by the restaurant.</small>
+        <a href="#contact" class="button button-light">Plan your visit <span>↗</span></a>
+      </div>
+      <div class="special-image">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="A colourful table of fresh food">
+        <span class="round-stamp">GOOD<br>FOOD<br>GOOD<br>MOOD</span>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading gallery-heading">
+        <div><p class="eyebrow">A FEAST FOR THE EYES</p><h2>Little moments,<br><em>beautifully served.</em></h2></div>
+        <p>Come for the food. Stay for the atmosphere. Here's a little glimpse of our world.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Restaurant interior">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85" alt="Plated restaurant dish">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=85" alt="Fresh ingredients">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Delicious meal on a table">
+      </div>
+    </section>
+
+    <section class="visit-section" id="contact">
+      <div class="visit-inner section-wrap">
+        <div><p class="eyebrow">YOUR TABLE IS WAITING</p><h2>Come hungry.<br><em>Leave happy.</em></h2></div>
+        <div class="visit-details">
+          <div><span>FIND US</span><p>123 Sample Street<br>Manikganj, Bangladesh</p></div>
+          <div><span>DROP BY</span><p>Every day<br>11:00 AM — 10:00 PM</p></div>
+          <div><span>SAY HELLO</span><p>+880 1XXX-XXXXXX<br>hello@example.com</p></div>
+          <a class="button button-light" href="mailto:hello@example.com">Contact the restaurant <span>↗</span></a>
+          <small>All contact details above are placeholders for this demo.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">OP</span><span class="brand-name">the orange plate<small>GOOD FOOD. GOOD MOOD.</small></span></a>
+    <p>Good food tastes better together.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> The Orange Plate</span><span>DEMO WEBSITE · MADE WITH CARE</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+</body>
+</html>
